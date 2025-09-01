@@ -1,50 +1,70 @@
-# Welcome to your Expo app 👋
+# ContaMente Mobile 📱💰
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+Sistema de controle financeiro pessoal desenvolvido em React Native com Expo.
 
-## Get started
+## Sobre o Projeto
 
-1. Install dependencies
+ContaMente é um aplicativo mobile para gerenciamento de finanças pessoais, permitindo controlar receitas, despesas e acompanhar o saldo de forma simples e intuitiva.
+
+### Funcionalidades
+
+- ✅ Dashboard com resumo financeiro
+- ✅ Listagem de transações
+- ✅ Categorização de receitas e despesas
+- ✅ Suporte a tema claro e escuro
+- 🔄 Integração com API .NET (em desenvolvimento)
+
+## Como Executar
+
+1. Instale as dependências
 
    ```bash
    npm install
    ```
 
-2. Start the app
+2. Inicie o aplicativo
 
    ```bash
    npx expo start
    ```
 
-In the output, you'll find options to open the app in a
+3. Execute no dispositivo de sua escolha:
+   - **Android**: Pressione `a` no terminal ou use o Expo Go
+   - **iOS**: Pressione `i` no terminal ou use o Expo Go
+   - **Web**: Pressione `w` no terminal
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+## Estrutura do Projeto
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
-
-## Get a fresh project
-
-When you're ready, run:
-
-```bash
-npm run reset-project
+```
+├── app/                 # Telas do aplicativo (file-based routing)
+├── components/          # Componentes reutilizáveis
+├── constants/           # Constantes (cores, configurações)
+├── hooks/              # Custom hooks
+├── services/           # Serviços de API
+├── types/              # Definições de tipos TypeScript
+├── utils/              # Funções utilitárias
+└── assets/             # Imagens, fontes e outros recursos
 ```
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+## Integração com API
 
-## Learn more
+O projeto está preparado para integração com uma API .NET. Configure a URL da API no arquivo `services/api.ts`:
 
-To learn more about developing your project with Expo, look at the following resources:
+```typescript
+const API_BASE_URL = 'https://sua-api.com/api';
+```
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+## Tecnologias Utilizadas
 
-## Join the community
+- **React Native** + **Expo**
+- **TypeScript**
+- **Expo Router** (File-based routing)
+- **Expo Vector Icons**
 
-Join our community of developers creating universal apps.
+## Próximos Passos
 
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+- [ ] Implementar telas de adicionar/editar transações
+- [ ] Adicionar gráficos de relatórios
+- [ ] Implementar autenticação
+- [ ] Configurar notificações push
+- [ ] Adicionar sincronização offline
